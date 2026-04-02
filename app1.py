@@ -524,7 +524,7 @@ if st.session_state.page == "Home":
     &nbsp;&nbsp;&nbsp;&nbsp;→ Input data is converted into numerical format using encoding<br><br>
 
     3️⃣ <b>Model processing</b><br>
-    &nbsp;&nbsp;&nbsp;&nbsp;→ Pre-trained <b>Bagging Regressor</b> model processes the input<br><br>
+    &nbsp;&nbsp;&nbsp;&nbsp;→ Pre-trained <b>Polynomial Regression</b> model processes the input<br><br>
 
     4️⃣ <b>Prediction</b><br>
     &nbsp;&nbsp;&nbsp;&nbsp;→ Model analyzes the data and predicts electricity consumption<br><br>
